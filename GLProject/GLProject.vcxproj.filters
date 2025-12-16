@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="images">
+      <UniqueIdentifier>{285d873e-735c-4eaf-bb42-8b93a71d75ba}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\OpenGL.SharedModule\src\glad.c">
+      <Filter>Resource Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SolarSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\include\GL\glxew.h">
+      <Filter>Resource Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\include\GL\wglew.h">
+      <Filter>Resource Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\include\GL\glew.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\advanced.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\basic.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\build.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\credits.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\glew.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\glxew.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\index.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\install.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\log.html">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\OpenGL.SharedModule\dependencies\libs\glew-1.9.0\doc\wglew.html">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\..\..\Downloads\earth.jpg">
+      <Filter>Source Files</Filter>
+    </Image>
+    <Image Include="..\..\..\..\..\Downloads\moon.jpg">
+      <Filter>Source Files</Filter>
+    </Image>
+    <Image Include="..\..\..\..\..\Downloads\sun.jpg">
+      <Filter>Source Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
